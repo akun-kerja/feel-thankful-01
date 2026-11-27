@@ -1,14 +1,14 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const TEXT = `You row them across, one at a time.
+const TEXT = `You are up before the ovens are warm.
 
-Every entry is someone on the far bank in the dark, holding something they made, hoping it matters. You do not ask them to hurry. You take the oar, steady the boat, and bring them over the black water slowly, so nothing they carry gets wet.
+The town is still dark. You measure the flour by hand and knead the dough until it stops fighting you. No one is awake to watch. The bread rises on its own time. You do not rush it.
 
-No one watches the crossings. No one counts them. The river only knows your arms are tired.
+By morning there are loaves on the shelves, warm enough to steam the window. People tear them open at their tables and never think of the hands that made them.
 
-Thank you for rowing anyway — for every crossing made without being asked, without a name called from the shore.
+Thank you for the early hours. For the flour on your sleeves. For the dough under your nails. For every loaf no one thanked you for.
 
-When the last boat is in, rest your hands on the oar. The water will keep moving without you for a while. And on the far bank, a small light still burns in a window, left on because someone crossed safely tonight.`;
+Leave one loaf on the sill tonight, to cool in the dark. Someone passing will smell it, and for a moment the whole street will feel like a kitchen.`;
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", TEXT, "utf8");
